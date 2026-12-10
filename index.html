@@ -177,6 +177,29 @@
   .hero3 figcaption{font:italic 13px "Libre Baskerville",Georgia,serif;color:var(--muted);margin-top:10px}
   @media(max-width:900px){.hero3 .wrap{grid-template-columns:1fr;gap:28px}.hero3 figure{height:300px}.search button{padding:0 14px}}
 
+  .mela-intro{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end}
+  .mela-intro p{font-size:17px;color:#4a4139;margin:12px 0 0;max-width:520px}
+  .mela-intro .count{font-size:14px;color:var(--muted)}
+  .cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+  .cat{position:relative;height:210px;border-radius:8px;overflow:hidden;text-decoration:none;color:#fff;display:block}
+  .cat img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+  .cat:hover img{transform:scale(1.04)}
+  .cat span{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(28,24,19,.78));font:600 18px "Instrument Sans",sans-serif}
+  .cat small{display:block;font-weight:400;font-size:13px;opacity:.9}
+  .stalls{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+  .stall{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;text-decoration:none;color:inherit;display:block}
+  .stall:hover{border-color:var(--clay)}
+  .stall .cover{height:120px;background:var(--sand)}
+  .stall .cover img{width:100%;height:100%;object-fit:cover;display:block}
+  .stall .who{display:flex;gap:10px;align-items:center;padding:12px 14px}
+  .stall .who img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:1px solid var(--line);margin-top:-30px;background:#fff}
+  .stall b{display:block;font:400 15px "Libre Baskerville",Georgia,serif}
+  .stall span{font-size:13px;color:var(--muted)}
+  .rowhead{display:flex;justify-content:space-between;align-items:baseline;margin-top:40px}
+  .rowhead h3{font:600 18px "Instrument Sans",sans-serif}
+  .rowhead a{font-size:14px;color:var(--clay);font-weight:600}
+  @media(max-width:900px){.mela-intro{grid-template-columns:1fr;gap:8px}.cats,.stalls{grid-template-columns:1fr 1fr}.cat{height:150px}}
+
   /* annotations */
   .note{display:none;position:absolute;z-index:5;max-width:300px;background:var(--note);color:#fff;font:13px/1.4 -apple-system,sans-serif;border-radius:10px;padding:9px 12px;box-shadow:0 6px 18px rgba(0,0,0,.18);text-align:left}
   .note b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#fff;color:var(--note);font-size:12px;margin-right:6px}
@@ -204,7 +227,7 @@
 <header><div class="wrap hl" style="position:relative">
   <div class="logo"><img class="mark" alt="" src="https://fairbengal.com/_next/image?url=%2Fimages%2Fbrand%2Fmark.webp&amp;w=96&amp;q=75">Lilavati’s <b>FairBengal</b></div>
   <nav>
-    <a href="#shop">Shop<small>Digital Mela</small></a>
+    <a href="#mela">Digital Mela<small>Books, crafts, textiles</small></a>
     <a href="#help">Get help in Bengal<small>Your assistant</small></a>
     <a href="#stories">Stories<small>Coffee House</small></a>
   </nav>
@@ -223,13 +246,37 @@
     </form>
     <div class="try">Try: <a class="chip-link">Feluda Samagra box set</a><a class="chip-link">Baluchari saree from Bishnupur</a><a class="chip-link">Puja gift for my parents</a></div>
     <div class="sent" id="sent">This is a mock, so the request was not sent.</div>
-    <p class="fine">You pay only after you accept the price. You can ask without an account, or <a href="#shop">browse the mela</a>.</p>
+    <p class="fine">You pay only after you accept the price, and you can ask without an account.</p>
+    <p class="fine" style="margin-top:6px">You can also walk the <a href="#mela">Digital Mela</a>, where 10 publishers and 12 artisans run their own stalls.</p>
   </div>
   <figure><img alt="Painting of a village fair in Bengal" src="https://fairbengal.com/_next/image?url=%2Fimages%2Ffairground%2Fkaruhat.webp&amp;w=1200&amp;q=75"></figure>
 </div>
   <div class="note" style="top:20px;left:20px"><b>2</b>The headline makes one promise and says who it is for. The live headline mixes shopping with professional services.</div>
   <div class="note" style="top:330px;left:46%"><b>3</b>The request box now sits on the first screen, with one main button. Tapping an example fills the box.</div>
   <div class="note" style="top:-6px;right:20px"><b>4</b>The site already detects the visitor’s country, so the bar above the menu shows it with prices in their currency. Delivery facts sit in the same bar.</div>
+</section>
+
+<section id="mela" style="position:relative"><div class="wrap">
+  <div class="mela-intro hl">
+    <div><h2>The Digital Mela</h2>
+    <p>In Bengal, people buy books at the Boi Mela and crafts at the Poush Mela in Santiniketan. The Digital Mela puts those stalls online. Each publisher and artisan runs their own stall and sets the price, and our Kolkata desk takes the order and ships it to you.</p></div>
+    <p class="count">10 publishers and 12 artisans have stalls today, from College Street to the Sundarbans.</p>
+  </div>
+  <div class="cats">
+    <a class="cat" target="_blank" rel="noopener" href="https://fairbengal.com/boimela"><img alt="" src="https://fairbengal.com/_next/image?url=%2Fimages%2Ffairground%2Fboimela.webp&amp;w=828&amp;q=75"><span>Books<small>From 10 Bengali publishers</small></span></a>
+    <a class="cat" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fstall-covers%2F2026%2F10%2Ffac6c017-611f-4350-85db-9fb65c6aa4fa.jpeg&amp;w=828&amp;q=75"><span>Handicrafts<small>Jewellery, dokra, paper goods</small></span></a>
+    <a class="cat" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat?category=TEXTILE"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F09%2Ffd010b2b-8c3f-4619-9965-283c3d5adca8.png&amp;w=828&amp;q=75"><span>Textiles<small>Hand-dyed batik from the Sundarbans</small></span></a>
+    <a class="cat" target="_blank" rel="noopener" href="https://fairbengal.com/iconic-places?cat=farms"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Ficonic-places%2F2026%2F10%2F05f2f3e1-f027-4ce1-b169-172c005a2a41.webp&amp;w=828&amp;q=75"><span>Farm produce<small>Heritage rice and dal from Bankura</small></span></a>
+  </div>
+  <div class="rowhead"><h3>Some of the stalls</h3><a target="_blank" rel="noopener" href="https://fairbengal.com/mela">See all stalls</a></div>
+  <div class="stalls">
+    <a class="stall" target="_blank" rel="noopener" href="https://fairbengal.com/publishers/kali-kolom-o-easel"><div class="cover"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F12%2F34176c22-4daf-465f-ab04-3aa32635b10d.jpg&amp;w=640&amp;q=75"></div><div class="who"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fpublisher-logos%2F2026%2F07%2F19331f4c-0ea0-45f7-92b7-ce604e459822.png&amp;w=96&amp;q=75"><div><b>Kali Kolom o Easel</b><span>Publisher · 36 books</span></div></div></a>
+    <a class="stall" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat/artisan/ayarna"><div class="cover"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fstall-covers%2F2026%2F10%2Ffac6c017-611f-4350-85db-9fb65c6aa4fa.jpeg&amp;w=640&amp;q=75"></div><div class="who"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fpublisher-logos%2F2026%2F09%2F3e922732-982c-4dac-97b2-0da8835ebcdd.jpeg&amp;w=96&amp;q=75"><div><b>Ayarna</b><span>Jewellery · 17 pieces</span></div></div></a>
+    <a class="stall" target="_blank" rel="noopener" href="https://fairbengal.com/publishers/aditya-pustakalaya"><div class="cover"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fstall-covers%2F2026%2F11%2F4cfb8093-4a79-46e4-b176-f87849c836a1.jpg&amp;w=640&amp;q=75"></div><div class="who"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fpublisher-logos%2F2026%2F11%2Fcb24e0e2-56b8-4a91-ab7e-db75c8e24c34.jpeg&amp;w=96&amp;q=75"><div><b>Aditya Pustakalaya</b><span>Publisher · 18 books</span></div></div></a>
+    <a class="stall" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat/artisan/tagore-association"><div class="cover"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F09%2F472d202a-e6ec-4663-8da7-5eed0a1f7bb2.png&amp;w=640&amp;q=75"></div><div class="who"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fpublisher-logos%2F2026%2F09%2F15606653-6769-4d01-a6ad-78cf72477bdb.png&amp;w=96&amp;q=75"><div><b>Tagore Association</b><span>Batik · 12 pieces</span></div></div></a>
+  </div>
+</div>
+  <div class="note" style="top:20px;right:20px"><b>11</b>The mela is FairBengal’s main idea. This section links it to the book and craft fairs Bengali buyers already know, and shows real stalls with their item counts.</div>
 </section>
 
 <section class="band"><div class="wrap">
@@ -285,7 +332,7 @@
 </div></section>
 
 <section id="shop" class="band"><div class="wrap">
-  <div class="center"><div class="eyebrow">Shop · Digital Mela</div><h2 style="font-size:32px">Popular at the mela</h2>
+  <div class="center"><div class="eyebrow">Shop · Digital Mela</div><h2 style="font-size:32px">From the stalls</h2>
   <p class="sub">Bought directly from the publisher or artisan named on each item.</p></div>
   <div class="grid g4 hl">
     <a class="card" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat/jute-cowrie-owl-charm-pendant-necklace"><div class="photo tall"><img alt="Jute, cowrie and owl charm necklace" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F12%2F8adc009d-a301-450d-8e70-4932157375aa.jpeg&amp;w=640&amp;q=75"></div><div class="maker">Ayarna</div><h3 style="font-size:16px">Jute, cowrie and owl charm necklace</h3><div class="price"><span>₹268</span></div><div class="est">Delivered to US: <span class="sample">add estimate</span></div></a>
