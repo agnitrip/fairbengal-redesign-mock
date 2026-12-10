@@ -254,6 +254,54 @@
     footer{padding-bottom:90px}
   }
 
+  @media(max-width:700px){
+    /* one spacing scale on phones: 8 / 12 / 16 / 24 / 40 */
+    .shipbar{display:none}
+    .mockbar{position:static}
+    .long-block{display:none}
+    section{padding:40px 0}
+    section h2{margin:0}
+    .center .sub,.mela-lead,section .sub{font-size:15px;margin-top:8px}
+    .grid,.cats,.stalls,.stats{margin-top:16px!important;gap:12px}
+    .rowhead{margin-top:24px}
+    .hero3{padding:24px 0 32px}
+    .hero3 .wrap{gap:16px}
+    .hero3 figure{height:150px}
+    .hero3 h1{font-size:36px}
+    .hero3 .lead{font-size:16px;margin:12px 0 16px}
+    .try{margin-top:12px;line-height:1.7}
+    .fine{margin-top:12px;font-size:13px}
+    .mela-head h2{font-size:24px}
+    .mela-lead{font-size:15px}
+    .cat{height:110px}.cat span{font-size:15px;padding:24px 12px 10px}
+    .card{padding:14px}
+    .swipe .photo{height:150px}
+    .card h3{font-size:17px!important}
+    .card p{font-size:14px}
+    .quote{font-size:13.5px;margin-top:10px}
+    .price{flex-wrap:wrap;gap:6px 10px;margin-top:12px;padding-top:10px;font-size:13px}
+    .sample{white-space:nowrap;font-size:10.5px}
+    .steps{display:block!important}
+    .step{gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+    .step:first-child{border-top:0;padding-top:0}
+    .step h3{font-size:17px!important}
+    .step .sub{font-size:14px;margin-top:2px}
+    .num{font-size:20px;width:20px}
+    .stats{grid-template-columns:1fr 1fr;row-gap:16px}
+    .stats b{font-size:26px}
+    .stats span{font-size:12.5px}
+    .team>*{flex-basis:70%}
+    .stories>*{flex-basis:80%}
+    .stories .photo{height:130px}
+    .svc .card{min-height:0}
+    .grid.svc{align-items:start}
+    .prod .est{font-size:12px}
+    .center .btn.ghost{display:block;text-align:center;padding:12px}
+    details{padding:12px 14px;margin-top:8px}
+    summary{font-size:15px}
+    .seller{gap:16px}
+  }
+
   /* annotations */
   .note{display:none;position:absolute;z-index:5;max-width:300px;background:var(--note);color:#fff;font:13px/1.4 -apple-system,sans-serif;border-radius:10px;padding:9px 12px;box-shadow:0 6px 18px rgba(0,0,0,.18);text-align:left}
   .note b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#fff;color:var(--note);font-size:12px;margin-right:6px}
@@ -293,16 +341,16 @@
 <section class="hero3" style="position:relative"><div class="wrap">
   <div>
     <h1 class="hl">Bolpur to Boston.<br><span class="h1b">Your shopping assistant in Bengal.</span></h1>
-    <p class="lead">Tell us what you want from Bengal, whether it is a College Street book or a gift for Ma. Someone at our Kolkata desk replies within 24 hours with one price that includes delivery.</p>
+    <p class="lead"><span class="long">Tell us what you want from Bengal, whether it is a College Street book or a gift for Ma. Someone at our Kolkata desk replies within 24 hours with one price that includes delivery.</span><span class="short">Tell us what you want from Bengal. Our Kolkata desk replies within 24 hours with one price that includes delivery.</span></p>
     <form class="search hl" id="ask">
       <label for="need" class="sr" style="position:absolute;left:-9999px">What do you need from Bengal?</label>
       <input id="need" placeholder="What do you need from Bengal?">
       <button type="submit">Get a price</button>
     </form>
-    <div class="try">Try: <a class="chip-link">Feluda Samagra box set</a><a class="chip-link">Baluchari saree from Bishnupur</a><a class="chip-link">Puja gift for my parents</a></div>
+    <div class="try">Try: <a class="chip-link">Feluda Samagra box set</a><a class="chip-link">Baluchari saree<span class="long"> from Bishnupur</span></a><a class="chip-link long">Puja gift for my parents</a></div>
     <div class="sent" id="sent">This is a mock, so the request was not sent.</div>
-    <p class="fine">You pay only after you accept the price, and you can ask without an account.</p>
-    <p class="fine" style="margin-top:6px">You can also walk the <a href="#mela">Digital Mela</a>, where 10 publishers and 12 artisans run their own stalls.</p>
+    <p class="fine"><span class="long">You pay only after you accept the price, and you can ask without an account.</span><span class="short">You pay only after you accept the price. Ships to 6 countries, duty paid.</span></p>
+    <p class="fine long-block" style="margin-top:6px">You can also walk the <a href="#mela">Digital Mela</a>, where 10 publishers and 12 artisans run their own stalls.</p>
   </div>
   <figure><img alt="Painting of a village fair in Bengal" src="https://fairbengal.com/_next/image?url=%2Fimages%2Ffairground%2Fkaruhat.webp&amp;w=1200&amp;q=75"></figure>
 </div>
@@ -347,7 +395,7 @@
 
 <section><div class="wrap">
   <div class="center"><div class="eyebrow">How it works</div><h2 style="font-size:32px">Three steps</h2></div>
-  <div class="grid g3 hl">
+  <div class="grid g3 hl steps">
     <div class="step"><div class="num">1</div><div><h3 style="font-size:19px">Tell us</h3><p class="sub">Say what you need in your own words.</p></div></div>
     <div class="step"><div class="num">2</div><div><h3 style="font-size:19px">Get one price in 24 hours</h3><p class="sub">A person in Kolkata checks it and sends the full delivered price.</p></div></div>
     <div class="step"><div class="num">3</div><div><h3 style="font-size:19px">Pay and we deliver</h3><p class="sub">Pay by card or UPI. We then buy the item and ship it to you.</p></div></div>
@@ -363,7 +411,7 @@
     <div><b>00</b><span>publishers and artisans<span class="sample">fill in</span></span></div>
     <div><b>24h</b><span>to a confirmed price</span></div>
   </div>
-  <div class="grid g3">
+  <div class="grid g3 swipe team">
     <div class="card person"><div class="avatar"></div><div><b>Team member name</b><p>Runs the desk. Answers your request.</p></div></div>
     <div class="card person"><div class="avatar"></div><div><b>Team member name</b><p>Buys from College Street and Bolpur.</p></div></div>
     <div class="card person"><div class="avatar"></div><div><b>Cheenta Academy</b><p>Teaching since [year]. FairBengal is its community project.</p></div></div>
@@ -408,7 +456,7 @@
 
 <section id="stories"><div class="wrap">
   <div class="center"><div class="eyebrow">Stories · Coffee House</div><h2 style="font-size:32px">From Bengal</h2></div>
-  <div class="grid g2">
+  <div class="grid g2 swipe stories">
     <a class="card" target="_blank" rel="noopener" href="https://fairbengal.com/discover"><div class="photo"><img alt="Woven in Air" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fadda-modules%2F2026%2F10%2F78a1aeda-746d-4f2d-9061-0741fed83406.webp&amp;w=640&amp;q=75"></div><h3>Woven in Air</h3><p>The story of Bengal’s textiles, spanning over 2,000 years.</p></a>
     <a class="card" target="_blank" rel="noopener" href="https://fairbengal.com/discover"><div class="photo"><img alt="Mathematical Science in Bengal" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fadda-modules%2F2026%2F11%2F691bf9aa-bab8-486e-8abb-a249a1427838.jpg&amp;w=640&amp;q=75"></div><h3>Mathematical Science in Bengal</h3><p>Talks and events from the Coffee House.</p></a>
   </div>
