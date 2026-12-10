@@ -221,6 +221,39 @@
   .quote{font:italic 14.5px/1.5 "Libre Baskerville",Georgia,serif;color:var(--ink);margin:14px 0 0;padding-left:12px;border-left:2px solid var(--clay)}
   .quote cite{display:block;font:normal 12.5px "Instrument Sans",sans-serif;color:var(--muted);margin-top:6px}
 
+  .short,.menu,.stickycta{display:none}
+  @media(max-width:700px){
+    .long{display:none}.short{display:inline}
+    .mockbar{font-size:12px}.mockbar .wrap{flex-wrap:nowrap}
+    .shipbar .wrap{padding:6px 16px;font-size:12px}
+    .wrap{padding:0 16px}
+    header .wrap{height:56px;gap:10px;position:relative}
+    .logo{font-size:12px;letter-spacing:.12em}.mark{height:24px;width:24px}
+    .wa{padding:6px 10px;font-size:13px;margin-left:auto}
+    .menu{display:block;border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 10px;font:500 13px "Instrument Sans",sans-serif;cursor:pointer}
+    nav{position:absolute;top:56px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:4px 16px 10px;z-index:40}
+    body.navopen nav{display:flex}
+    nav a{padding:10px 0;border-top:1px solid var(--line)}
+    .hero3{padding:28px 0 36px}
+    .hero3 .wrap{gap:20px}
+    .hero3 h1{font-size:38px}
+    .hero3 .lead{font-size:16px;margin:12px 0 18px}
+    .search input{height:50px;font-size:15px;padding:0 12px}
+    .hero3 figure{height:170px;border-radius:85px 85px 8px 8px;order:-1}
+    section{padding:36px 0}
+    section h2{font-size:24px!important}
+    .swipe{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-right:-16px;padding-right:16px;-webkit-overflow-scrolling:touch}
+    .swipe>*{flex:0 0 78%;scroll-snap-align:start}
+    .stalls.swipe>*{flex-basis:62%}
+    .swipe .photo{height:160px}
+    .prod{grid-template-columns:1fr 1fr!important;gap:10px}
+    .prod .card{padding:10px}.prod .photo.tall{height:140px}.prod h3{font-size:14px!important}
+    .stats{gap:14px}
+    .stickycta{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:45;background:var(--ink);color:#fff;text-align:center;text-decoration:none;font-weight:600;padding:14px;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.25);transform:translateY(120%);transition:transform .25s}
+    body.pastHero .stickycta{transform:none}
+    footer{padding-bottom:90px}
+  }
+
   /* annotations */
   .note{display:none;position:absolute;z-index:5;max-width:300px;background:var(--note);color:#fff;font:13px/1.4 -apple-system,sans-serif;border-radius:10px;padding:9px 12px;box-shadow:0 6px 18px rgba(0,0,0,.18);text-align:left}
   .note b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#fff;color:var(--note);font-size:12px;margin-right:6px}
@@ -240,13 +273,14 @@
 <body>
 
 <div class="mockbar"><div class="wrap">
-  <span><b>Design mock</b> of a new FairBengal home page. Photos and prices come from fairbengal.com. Yellow tags mark numbers to fill in.</span>
+  <span class="long"><b>Design mock</b> of a new FairBengal home page. Photos and prices come from fairbengal.com. Yellow tags mark numbers to fill in.</span><span class="short"><b>Design mock</b> · yellow tags are placeholders</span>
   <button id="toggle" type="button">Show what changed</button>
 </div></div>
 
-<div class="shipbar"><div class="wrap"><span>We ship from Kolkata to India, the US, UK, Canada, Australia and the UAE. Duty is paid before the parcel leaves.</span><a href="#" data-mock>United States · USD</a></div></div>
+<div class="shipbar"><div class="wrap"><span class="long">We ship from Kolkata to India, the US, UK, Canada, Australia and the UAE. Duty is paid before the parcel leaves.</span><span class="short">Ships to 6 countries · duty paid</span><a href="#" data-mock>United States · USD</a></div></div>
 <header><div class="wrap hl" style="position:relative">
   <div class="logo"><img class="mark" alt="" src="https://fairbengal.com/_next/image?url=%2Fimages%2Fbrand%2Fmark.webp&amp;w=96&amp;q=75">Lilavati’s <b>FairBengal</b></div>
+  <button class="menu" type="button" aria-label="Open menu" aria-expanded="false">Menu</button>
   <nav>
     <a href="#mela">Digital Mela<small>Books, crafts, textiles</small></a>
     <a href="#help">Get help in Bengal<small>Your assistant</small></a>
@@ -290,7 +324,7 @@
     <a class="cat" target="_blank" rel="noopener" href="https://fairbengal.com/iconic-places?cat=farms"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Ficonic-places%2F2026%2F10%2F05f2f3e1-f027-4ce1-b169-172c005a2a41.webp&amp;w=828&amp;q=75"><span>Farm produce</span></a>
   </div>
   <div class="rowhead"><h3>A few of the stalls</h3></div>
-  <div class="stalls">
+  <div class="stalls swipe">
     <a class="stall" target="_blank" rel="noopener" href="https://fairbengal.com/publishers/kali-kolom-o-easel"><div class="cover"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F12%2F34176c22-4daf-465f-ab04-3aa32635b10d.jpg&amp;w=640&amp;q=75"></div><div class="who"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fpublisher-logos%2F2026%2F07%2F19331f4c-0ea0-45f7-92b7-ce604e459822.png&amp;w=96&amp;q=75"><div><b>Kali Kolom o Easel</b><span>Publisher · 36 books</span></div></div></a>
     <a class="stall" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat/artisan/ayarna"><div class="cover"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fstall-covers%2F2026%2F10%2Ffac6c017-611f-4350-85db-9fb65c6aa4fa.jpeg&amp;w=640&amp;q=75"></div><div class="who"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fpublisher-logos%2F2026%2F09%2F3e922732-982c-4dac-97b2-0da8835ebcdd.jpeg&amp;w=96&amp;q=75"><div><b>Ayarna</b><span>Jewellery · 17 pieces</span></div></div></a>
     <a class="stall" target="_blank" rel="noopener" href="https://fairbengal.com/publishers/aditya-pustakalaya"><div class="cover"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fstall-covers%2F2026%2F11%2F4cfb8093-4a79-46e4-b176-f87849c836a1.jpg&amp;w=640&amp;q=75"></div><div class="who"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fpublisher-logos%2F2026%2F11%2Fcb24e0e2-56b8-4a91-ab7e-db75c8e24c34.jpeg&amp;w=96&amp;q=75"><div><b>Aditya Pustakalaya</b><span>Publisher · 18 books</span></div></div></a>
@@ -303,7 +337,7 @@
 <section class="band"><div class="wrap">
   <div class="center"><div class="eyebrow">What it costs</div><h2 style="font-size:32px">Recent orders, door to door</h2>
   <p class="sub">The price you are quoted covers the item, shipping, duty and our fee.</p></div>
-  <div class="grid g3 hl">
+  <div class="grid g3 hl swipe">
     <div class="card"><div class="photo"><img alt="Feluda Samagra box set, packed" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Frequest-photos%2F2026%2F10%2F8a03d761-8c70-458a-af3b-643f2335a897.jpg&amp;w=640&amp;q=75"></div><div class="route">College Street → India</div><h3>Feluda Samagra 1-2, box set</h3><p>The desk bought the set from the publisher and posted it.</p><p class="quote">“Add the customer’s own words about this order.”<cite>First name, city <span class="sample">add quote</span></cite></p><div class="price"><span>Delivered in <span class="sample">add days</span></span><b><span class="sample">add delivered price</span></b></div></div>
     <div class="card"><div class="photo"><img alt="Batik bedsheet" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F09%2Ffd010b2b-8c3f-4619-9965-283c3d5adca8.png&amp;w=640&amp;q=75"></div><div class="route">Sundarbans → Bengaluru</div><h3>Hand-dyed batik bedsheet</h3><p>Dyed by an artist in the Sundarbans and sent to a buyer in Bengaluru.</p><p class="quote">“Add the customer’s own words about this order.”<cite>First name, city <span class="sample">add quote</span></cite></p><div class="price"><span>Delivered in <span class="sample">add days</span></span><b><span class="sample">add delivered price</span></b></div></div>
     <div class="card"><div class="photo"><img alt="Deepawali bookmark set" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Frequest-photos%2F2026%2F11%2F6e9cfb16-7804-4540-b824-f62664c8decf.jpeg&amp;w=640&amp;q=75"></div><div class="route">Potrabali → Kolkata</div><h3>Deepawali bookmark set</h3><p>Bookmarks from Potrabali’s stall, sent to a buyer in Kolkata.</p><p class="quote">“Add the customer’s own words about this order.”<cite>First name, city <span class="sample">add quote</span></cite></p><div class="price"><span>Delivered in <span class="sample">add days</span></span><b><span class="sample">add delivered price</span></b></div></div>
@@ -339,7 +373,7 @@
 
 <section id="help"><div class="wrap">
   <div class="center"><div class="eyebrow">Get help in Bengal</div><h2 style="font-size:32px">What your assistant in Bengal can do</h2></div>
-  <div class="grid g4 svc hl">
+  <div class="grid g4 svc hl swipe">
     <div class="card"><span class="tag live">Shopping</span><h3>Shop for you</h3><p>We buy from any shop in Bengal, check the piece and ship it.</p><a href="#" data-mock>How shopping works →</a></div>
     <div class="card"><span class="tag live">Gifting</span><h3>Send gifts home</h3><p>Give us the dates once. We remind you before each one and deliver the gift.</p><a href="#" data-mock>How gifting works →</a></div>
     <div class="card"><span class="tag">Legal and tax</span><h3>Find a lawyer or accountant</h3><p>We introduce someone we have worked with and agree the fee up front. If a paper gets stuck, we follow up.</p><a href="#" data-mock>Who they are and fees →</a></div>
@@ -351,7 +385,7 @@
 <section id="shop" class="band"><div class="wrap">
   <div class="center"><div class="eyebrow">Shop · Digital Mela</div><h2 style="font-size:32px">From the stalls</h2>
   <p class="sub">Bought directly from the publisher or artisan named on each item.</p></div>
-  <div class="grid g4 hl">
+  <div class="grid g4 hl prod">
     <a class="card" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat/jute-cowrie-owl-charm-pendant-necklace"><div class="photo tall"><img alt="Jute, cowrie and owl charm necklace" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F12%2F8adc009d-a301-450d-8e70-4932157375aa.jpeg&amp;w=640&amp;q=75"></div><div class="maker">Ayarna</div><h3 style="font-size:16px">Jute, cowrie and owl charm necklace</h3><div class="price"><span>₹268</span></div><div class="est">Delivered to US: <span class="sample">add estimate</span></div></a>
     <a class="card" target="_blank" rel="noopener" href="https://fairbengal.com/books/deboranjanii"><div class="photo tall"><img alt="Deboranjanii" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F09%2Fbc48fecf-8f15-496e-ba8c-b74a41243c04.jpeg&amp;w=640&amp;q=75"></div><div class="maker">Aritra Prakashani</div><h3 style="font-size:16px">Deboranjanii</h3><div class="price"><span>₹350</span></div><div class="est">Delivered to US: <span class="sample">add estimate</span></div></a>
     <a class="card" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat/embroidery-kurta"><div class="photo tall"><img alt="Embroidery kurta" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F10%2F9b89b95b-997e-439d-ad31-25a852038549.png&amp;w=640&amp;q=75"></div><div class="maker">Prakrit</div><h3 style="font-size:16px">Embroidery kurta</h3><div class="price"><span>₹642</span></div><div class="est">Delivered to US: <span class="sample">add estimate</span></div></a>
@@ -385,6 +419,8 @@
   <a class="btn ghost" href="#" data-mock>Apply for a stall</a>
 </div></section>
 
+<a class="stickycta" href="#ask">Get a price from our Kolkata desk</a>
+
 <footer><div class="wrap">
   <span>Lilavati’s FairBengal is a community project of Lilavati Publishers and Cheenta Academy, Kolkata.</span>
   <span>Stories · Delivery &amp; returns · Privacy · Terms · Contact</span>
@@ -398,6 +434,12 @@
   document.querySelectorAll('[data-mock]').forEach(a => a.addEventListener('click', e => e.preventDefault()));
   const t = document.getElementById('toggle');
   t.addEventListener('click', () => { const on = document.body.classList.toggle('notes'); t.textContent = on ? 'Hide notes' : 'Show what changed'; });
+  const mb=document.querySelector('.menu');
+  mb.addEventListener('click',()=>{const o=document.body.classList.toggle('navopen');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu';});
+  document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{document.body.classList.remove('navopen');mb.textContent='Menu';}));
+  const hero=document.querySelector('.hero3');
+  new IntersectionObserver(([e])=>document.body.classList.toggle('pastHero',!e.isIntersecting)).observe(hero);
+  document.querySelector('.stickycta').addEventListener('click',e=>{e.preventDefault();window.scrollTo({top:0,behavior:'smooth'});setTimeout(()=>need.focus(),400);});
 </script>
 </body>
 </html>
