@@ -200,6 +200,22 @@
   .rowhead a{font-size:14px;color:var(--clay);font-weight:600}
   @media(max-width:900px){.mela-intro{grid-template-columns:1fr;gap:8px}.cats,.stalls{grid-template-columns:1fr 1fr}.cat{height:150px}}
 
+  .mela-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+  .mela-head a{font-size:15px;font-weight:600;color:var(--clay);white-space:nowrap}
+  .mela-lead{font-size:17px;color:#4a4139;margin:10px 0 0;max-width:640px}
+  .cats{margin-top:24px}
+  .cat{height:160px}
+  .cat span{padding:30px 14px 12px;font-size:17px}
+  .rowhead{margin-top:32px}
+  .rowhead h3{font-size:15px;color:var(--muted);font-weight:500}
+  .stalls{margin-top:12px}
+  .stall .cover{height:90px}
+  .stall .who{padding:10px 12px}
+  .stall .who img{width:32px;height:32px;margin-top:-24px}
+  .stall b{font-size:14px}
+  .stall span{font-size:12.5px}
+  @media(max-width:900px){.cat{height:120px}}
+
   /* annotations */
   .note{display:none;position:absolute;z-index:5;max-width:300px;background:var(--note);color:#fff;font:13px/1.4 -apple-system,sans-serif;border-radius:10px;padding:9px 12px;box-shadow:0 6px 18px rgba(0,0,0,.18);text-align:left}
   .note b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#fff;color:var(--note);font-size:12px;margin-right:6px}
@@ -257,18 +273,18 @@
 </section>
 
 <section id="mela" style="position:relative"><div class="wrap">
-  <div class="mela-intro hl">
-    <div><h2>The Digital Mela</h2>
-    <p>In Bengal, people buy books at the Boi Mela and crafts at the Poush Mela in Santiniketan. The Digital Mela puts those stalls online. Each publisher and artisan runs their own stall and sets the price, and our Kolkata desk takes the order and ships it to you.</p></div>
-    <p class="count">10 publishers and 12 artisans have stalls today, from College Street to the Sundarbans.</p>
+  <div class="mela-head hl">
+    <h2>The Digital Mela</h2>
+    <a target="_blank" rel="noopener" href="https://fairbengal.com/mela">See all 22 stalls</a>
   </div>
+  <p class="mela-lead">In Bengal, people buy books at the Boi Mela and crafts at the Poush Mela. The Digital Mela puts those stalls online, and each publisher and artisan sets their own price.</p>
   <div class="cats">
-    <a class="cat" target="_blank" rel="noopener" href="https://fairbengal.com/boimela"><img alt="" src="https://fairbengal.com/_next/image?url=%2Fimages%2Ffairground%2Fboimela.webp&amp;w=828&amp;q=75"><span>Books<small>From 10 Bengali publishers</small></span></a>
-    <a class="cat" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fstall-covers%2F2026%2F11%2Fdf82b685-9450-46b9-a316-b28e13c6159b.jpg&amp;w=828&amp;q=75"><span>Handicrafts<small>Jewellery, dokra, paper goods</small></span></a>
-    <a class="cat" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat?category=TEXTILE"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F09%2Ffd010b2b-8c3f-4619-9965-283c3d5adca8.png&amp;w=828&amp;q=75"><span>Textiles<small>Hand-dyed batik from the Sundarbans</small></span></a>
-    <a class="cat" target="_blank" rel="noopener" href="https://fairbengal.com/iconic-places?cat=farms"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Ficonic-places%2F2026%2F10%2F05f2f3e1-f027-4ce1-b169-172c005a2a41.webp&amp;w=828&amp;q=75"><span>Farm produce<small>Heritage rice and dal from Bankura</small></span></a>
+    <a class="cat" target="_blank" rel="noopener" href="https://fairbengal.com/boimela"><img alt="" src="https://fairbengal.com/_next/image?url=%2Fimages%2Ffairground%2Fboimela.webp&amp;w=828&amp;q=75"><span>Books</span></a>
+    <a class="cat" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fstall-covers%2F2026%2F11%2Fdf82b685-9450-46b9-a316-b28e13c6159b.jpg&amp;w=828&amp;q=75"><span>Handicrafts</span></a>
+    <a class="cat" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat?category=TEXTILE"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F09%2Ffd010b2b-8c3f-4619-9965-283c3d5adca8.png&amp;w=828&amp;q=75"><span>Textiles</span></a>
+    <a class="cat" target="_blank" rel="noopener" href="https://fairbengal.com/iconic-places?cat=farms"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Ficonic-places%2F2026%2F10%2F05f2f3e1-f027-4ce1-b169-172c005a2a41.webp&amp;w=828&amp;q=75"><span>Farm produce</span></a>
   </div>
-  <div class="rowhead"><h3>Some of the stalls</h3><a target="_blank" rel="noopener" href="https://fairbengal.com/mela">See all stalls</a></div>
+  <div class="rowhead"><h3>A few of the stalls</h3></div>
   <div class="stalls">
     <a class="stall" target="_blank" rel="noopener" href="https://fairbengal.com/publishers/kali-kolom-o-easel"><div class="cover"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F12%2F34176c22-4daf-465f-ab04-3aa32635b10d.jpg&amp;w=640&amp;q=75"></div><div class="who"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fpublisher-logos%2F2026%2F07%2F19331f4c-0ea0-45f7-92b7-ce604e459822.png&amp;w=96&amp;q=75"><div><b>Kali Kolom o Easel</b><span>Publisher · 36 books</span></div></div></a>
     <a class="stall" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat/artisan/ayarna"><div class="cover"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fstall-covers%2F2026%2F10%2Ffac6c017-611f-4350-85db-9fb65c6aa4fa.jpeg&amp;w=640&amp;q=75"></div><div class="who"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fpublisher-logos%2F2026%2F09%2F3e922732-982c-4dac-97b2-0da8835ebcdd.jpeg&amp;w=96&amp;q=75"><div><b>Ayarna</b><span>Jewellery · 17 pieces</span></div></div></a>
