@@ -92,6 +92,17 @@
   footer{border-top:1px solid var(--line);padding:28px 0 60px;font-size:13.5px;color:var(--muted)}
   footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
+  .mark{height:30px;width:30px;vertical-align:middle;margin-right:8px}
+  .strip{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin-top:34px}
+  .strip figure{margin:0;height:230px;border-radius:120px 120px 14px 14px;overflow:hidden;border:1px solid var(--line)}
+  .strip img,.photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .photo{height:190px;border-radius:10px;overflow:hidden;margin-bottom:14px;background:var(--sand)}
+  .photo.tall{height:210px}
+  a.card{text-decoration:none;display:block}
+  a.card:hover{border-color:var(--clay)}
+  .credit{font-size:12px;color:var(--muted);margin-top:14px}
+  @media(max-width:820px){.strip{grid-template-columns:1fr}.strip figure{height:170px}}
+
   /* annotations */
   .note{display:none;position:absolute;z-index:5;max-width:300px;background:var(--note);color:#fff;font:13px/1.4 -apple-system,sans-serif;border-radius:10px;padding:9px 12px;box-shadow:0 6px 18px rgba(0,0,0,.18);text-align:left}
   .note b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#fff;color:var(--note);font-size:12px;margin-right:6px}
@@ -111,12 +122,12 @@
 <body>
 
 <div class="mockbar"><div class="wrap">
-  <span><b>Design mock.</b> Not the live FairBengal site. Forms and links do nothing. Figures marked “sample” are placeholders.</span>
+  <span><b>Design mock.</b> Not the live FairBengal site. Forms and links do nothing. Photos, products and prices are from fairbengal.com. Figures marked “sample” or “add” are placeholders.</span>
   <button id="toggle" type="button">Show what changed</button>
 </div></div>
 
 <header><div class="wrap hl" style="position:relative">
-  <div class="logo">Lilavati’s <b>FairBengal</b></div>
+  <div class="logo"><img class="mark" alt="" src="https://fairbengal.com/_next/image?url=%2Fimages%2Fbrand%2Fmark.webp&amp;w=96&amp;q=75">Lilavati’s <b>FairBengal</b></div>
   <nav>
     <a href="#shop">Shop<small>Digital Mela</small></a>
     <a href="#help">Get help in Bengal<small>Your assistant</small></a>
@@ -148,20 +159,25 @@
   </form>
   <div class="shipto">Delivering to <b>United States</b> · prices shown in <b>USD</b> · <a href="#" data-mock>change</a></div>
 
+  <div class="strip">
+    <figure><img alt="Painting of a Bengal village fair" src="https://fairbengal.com/_next/image?url=%2Fimages%2Ffairground%2Fkaruhat.webp&amp;w=1200&amp;q=75"></figure>
+    <figure><img alt="Old photograph of College Street, Kolkata" src="https://fairbengal.com/_next/image?url=%2Fimages%2Fdistricts%2Fstory-kolkata-college.webp&amp;w=1080&amp;q=75"></figure>
+  </div>
+
   <div class="note" style="top:40px;left:20px"><b>2</b>One promise and one named audience, in place of two products in one headline.</div>
   <div class="note" style="top:300px;right:20px"><b>3</b>The request box is the first thing on screen. One primary button. Example chips fill the box.</div>
   <div class="note" style="bottom:30px;left:20px"><b>4</b>Country is already detected, so show it and price in local currency.</div>
 </div></section>
 
 <section class="band"><div class="wrap">
-  <div class="center"><div class="eyebrow">What it costs</div><h2 style="font-size:32px">Three recent requests, door to door</h2>
+  <div class="center"><div class="eyebrow">What it costs</div><h2 style="font-size:32px">Recent orders, door to door</h2>
   <p class="sub">The price you are quoted covers the item, shipping, duty and our fee.</p></div>
   <div class="grid g3 hl">
-    <div class="card"><div class="route">College Street → Boston</div><h3>Feluda Samagra 1–2, box set</h3><p>Bought from the publisher, checked, packed and shipped by express.</p><div class="price"><span>Delivered in 5 days</span><b>$48<span class="sample">sample</span></b></div></div>
-    <div class="card"><div class="route">Sundarbans → Bengaluru</div><h3>Hand-dyed batik bedsheet</h3><p>From Tagore Association’s stall, by courier from Kolkata.</p><div class="price"><span>Delivered in 4 days</span><b>₹1,850<span class="sample">sample</span></b></div></div>
-    <div class="card"><div class="route">Gariahat → Salt Lake</div><h3>Birthday gift for Ma</h3><p>Sweets, a tant saree and a handwritten card, on the day.</p><div class="price"><span>Same-day delivery</span><b>₹3,200<span class="sample">sample</span></b></div></div>
+    <div class="card"><div class="photo"><img alt="Feluda Samagra box set, packed" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Frequest-photos%2F2026%2F10%2F8a03d761-8c70-458a-af3b-643f2335a897.jpg&amp;w=640&amp;q=75"></div><div class="route">College Street → India</div><h3>Feluda Samagra 1–2, box set</h3><p>Bought, checked and packed by the desk.</p><div class="price"><span>Delivered in <span class="sample">add days</span></span><b><span class="sample">add delivered price</span></b></div></div>
+    <div class="card"><div class="photo"><img alt="Batik bedsheet" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F09%2Ffd010b2b-8c3f-4619-9965-283c3d5adca8.png&amp;w=640&amp;q=75"></div><div class="route">Sundarbans → Bengaluru</div><h3>Hand-dyed batik bedsheet</h3><p>From an artist in the Sundarbans to a home in Karnataka.</p><div class="price"><span>Delivered in <span class="sample">add days</span></span><b><span class="sample">add delivered price</span></b></div></div>
+    <div class="card"><div class="photo"><img alt="Deepawali bookmark set" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Frequest-photos%2F2026%2F11%2F6e9cfb16-7804-4540-b824-f62664c8decf.jpeg&amp;w=640&amp;q=75"></div><div class="route">Potrabali → Kolkata</div><h3>Deepawali bookmark set</h3><p>Paper goods from the maker’s stall, delivered in the city.</p><div class="price"><span>Delivered in <span class="sample">add days</span></span><b><span class="sample">add delivered price</span></b></div></div>
   </div>
-  <div class="note" style="top:20px;right:20px"><b>5</b>Real orders with a delivered price and days taken, including one overseas. Replace the sample figures with actual orders.</div>
+  <div class="note" style="top:20px;right:20px"><b>5</b>These are the site’s own “Just delivered” orders and photos. Add the delivered price and days to each, and include at least one overseas order.</div>
 </div></section>
 
 <section><div class="wrap">
@@ -209,10 +225,10 @@
   <div class="center"><div class="eyebrow">Shop · Digital Mela</div><h2 style="font-size:32px">Popular at the mela</h2>
   <p class="sub">Bought directly from the publisher or artisan named on each item.</p></div>
   <div class="grid g4 hl">
-    <div class="card"><div class="thumb">product photo</div><div class="maker">Ayarna</div><h3 style="font-size:16px">Jute, cowrie and owl charm necklace</h3><div class="price"><span>₹268</span></div><div class="est">About $19 delivered to US<span class="sample">sample</span></div></div>
-    <div class="card"><div class="thumb">product photo</div><div class="maker">Aritra Prakashani</div><h3 style="font-size:16px">Deboranjanii</h3><div class="price"><span>₹350</span></div><div class="est">About $21 delivered to US<span class="sample">sample</span></div></div>
-    <div class="card"><div class="thumb">product photo</div><div class="maker">Prakrit</div><h3 style="font-size:16px">Embroidery kurta</h3><div class="price"><span>₹642</span></div><div class="est">About $27 delivered to US<span class="sample">sample</span></div></div>
-    <div class="card"><div class="thumb">product photo</div><div class="maker">Mahua Publishers</div><h3 style="font-size:16px">Sabitri Boishnabi</h3><div class="price"><span>₹200</span></div><div class="est">About $18 delivered to US<span class="sample">sample</span></div></div>
+    <a class="card" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat/jute-cowrie-owl-charm-pendant-necklace"><div class="photo tall"><img alt="Jute, cowrie and owl charm necklace" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F12%2F8adc009d-a301-450d-8e70-4932157375aa.jpeg&amp;w=640&amp;q=75"></div><div class="maker">Ayarna</div><h3 style="font-size:16px">Jute, cowrie and owl charm necklace</h3><div class="price"><span>₹268</span></div><div class="est">Delivered to US: <span class="sample">add estimate</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://fairbengal.com/books/deboranjanii"><div class="photo tall"><img alt="Deboranjanii" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F09%2Fbc48fecf-8f15-496e-ba8c-b74a41243c04.jpeg&amp;w=640&amp;q=75"></div><div class="maker">Aritra Prakashani</div><h3 style="font-size:16px">Deboranjanii</h3><div class="price"><span>₹350</span></div><div class="est">Delivered to US: <span class="sample">add estimate</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat/embroidery-kurta"><div class="photo tall"><img alt="Embroidery kurta" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F10%2F9b89b95b-997e-439d-ad31-25a852038549.png&amp;w=640&amp;q=75"></div><div class="maker">Prakrit</div><h3 style="font-size:16px">Embroidery kurta</h3><div class="price"><span>₹642</span></div><div class="est">Delivered to US: <span class="sample">add estimate</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://fairbengal.com/karuhat/ramakrishna-sarada-devi-vivekananda-dial-with-maroon-textured-strap"><div class="photo tall"><img alt="Ramakrishna, Sarada Devi and Vivekananda dial watch" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F12%2F72c15a9c-eedc-4468-810b-e483b70ff2b2.jpeg&amp;w=640&amp;q=75"></div><div class="maker">Pranta Optics and Watch</div><h3 style="font-size:16px">Ramakrishna, Sarada Devi and Vivekananda dial watch</h3><div class="price"><span>₹1,445</span></div><div class="est">Delivered to US: <span class="sample">add estimate</span></div></a>
   </div>
   <div class="center" style="margin-top:26px"><a class="btn ghost" href="#" data-mock>Browse books, crafts, textiles and farm produce</a></div>
   <div class="note" style="top:20px;right:20px"><b>9</b>Real products with prices on the home page, and an estimated delivered price for the visitor’s country before they ask.</div>
@@ -229,7 +245,15 @@
   <div class="note" style="top:20px;left:20px"><b>10</b>Fee, payment, duty and returns answered once, in one place, and consistent with the delivery page.</div>
 </div></section>
 
-<section class="band" id="stories"><div class="wrap seller">
+<section id="stories"><div class="wrap">
+  <div class="center"><div class="eyebrow">Stories · Coffee House</div><h2 style="font-size:32px">From Bengal</h2></div>
+  <div class="grid g2">
+    <a class="card" target="_blank" rel="noopener" href="https://fairbengal.com/discover"><div class="photo"><img alt="Woven in Air" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fadda-modules%2F2026%2F10%2F78a1aeda-746d-4f2d-9061-0741fed83406.webp&amp;w=640&amp;q=75"></div><h3>Woven in Air</h3><p>The story of Bengal’s textiles, spanning over 2,000 years.</p></a>
+    <a class="card" target="_blank" rel="noopener" href="https://fairbengal.com/discover"><div class="photo"><img alt="Mathematical Science in Bengal" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fadda-modules%2F2026%2F11%2F691bf9aa-bab8-486e-8abb-a249a1427838.jpg&amp;w=640&amp;q=75"></div><h3>Mathematical Science in Bengal</h3><p>Talks and events from the Coffee House.</p></a>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap seller">
   <div><div class="eyebrow">For publishers and artisans</div><h2 style="font-size:26px">Run a stall at the mela</h2><p class="sub">The stall is yours. We bring the buyers and handle the parcels.</p></div>
   <a class="btn ghost" href="#" data-mock>Apply for a stall</a>
 </div></section>
@@ -237,6 +261,7 @@
 <footer><div class="wrap">
   <span>Lilavati’s FairBengal is a community project of Lilavati Publishers and Cheenta Academy, Kolkata.</span>
   <span>Stories · Delivery &amp; returns · Privacy · Terms · Contact</span>
+  <span class="credit" style="flex-basis:100%">Design mock. Photos, product names and prices are loaded from fairbengal.com and belong to FairBengal and its sellers.</span>
 </div></footer>
 
 <script>
