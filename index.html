@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>FairBengal home page mock</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital@0;1&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#fbf8f2; --card:#ffffff; --ink:#1d1a16; --muted:#6b6258; --line:#e8dfd0;
@@ -132,6 +134,49 @@
   @media(max-width:900px){.hero2 .wrap{grid-template-columns:1fr;gap:30px}.art{height:360px}.art .small{height:140px}.float{right:4px;bottom:50px}}
   @media (prefers-reduced-motion:reduce){.float{animation:none}}
 
+  /* ---- skin: FairBengal's own type and colours, fewer template habits ---- */
+  :root{--bg:#fff;--ink:#1c1813;--muted:#6b625a;--line:#e9e2d6;--clay:#a4643a;--clay-dark:#874e2b;--sand:#f7f3ec;--green:#63704c;--band:#513e2e}
+  body{font-family:"Instrument Sans",-apple-system,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+  h1,h2{font-family:"Instrument Sans",sans-serif;font-weight:600;letter-spacing:-.02em}
+  h3{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+  .eyebrow{display:none}
+  .center{text-align:left}.center .sub{margin:8px 0 0}
+  section h2{font-size:28px!important}
+  .card{border-radius:8px}
+  .btn{border-radius:6px}
+  .band{background:var(--sand);border:0}
+  .num{background:none;color:var(--clay);width:auto;height:auto;font:600 26px "Instrument Sans",sans-serif;display:block}
+  .stats b{font:600 32px "Instrument Sans",sans-serif;color:var(--ink)}
+  .tag,.tag.live{background:none;border:0;padding:0;color:var(--muted);font-size:12.5px;border-radius:0}
+  .route{letter-spacing:0;text-transform:none;font-size:13px;color:var(--clay)}
+  .photo,.thumb{border-radius:6px}
+  .wa{border-radius:6px}
+  .wa::before{display:none}
+  .logo{font-family:"Instrument Sans",sans-serif;letter-spacing:.18em;font-weight:500}
+
+  .shipbar{background:var(--band);color:#efe6d8;font-size:13px}
+  .shipbar .wrap{display:flex;justify-content:space-between;gap:12px;padding:8px 20px;flex-wrap:wrap}
+  .shipbar a{color:#fff;text-decoration:none;font-weight:600}
+
+  .hero3{padding:56px 0 64px}
+  .hero3 .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  .hero3 h1{font-size:clamp(40px,5.2vw,64px);line-height:1.02;letter-spacing:-.03em}
+  .hero3 .lead{font-size:18px;color:#4a4139;margin:18px 0 28px;max-width:500px;line-height:1.5}
+  .search{display:flex;border:1.5px solid var(--ink);border-radius:6px;overflow:hidden;background:#fff}
+  .search input{flex:1;border:0;padding:0 16px;height:56px;font:inherit;font-size:16px;min-width:0;background:#fff}
+  .search input:focus{outline:none}
+  .search:focus-within{box-shadow:0 0 0 3px rgba(164,100,58,.25)}
+  .search button{border:0;background:var(--ink);color:#fff;font:600 15px "Instrument Sans",sans-serif;padding:0 22px;cursor:pointer;white-space:nowrap}
+  .search button:hover{background:var(--clay-dark)}
+  .try{font-size:14px;color:var(--muted);margin-top:14px;line-height:1.9}
+  .try a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#c9bba6;cursor:pointer;margin-right:12px}
+  .fine{font-size:13.5px;color:var(--muted);margin-top:18px}
+  .fine a{color:var(--ink)}
+  .hero3 figure{margin:0;height:480px;border-radius:240px 240px 8px 8px;overflow:hidden}
+  .hero3 figure img{width:100%;height:100%;object-fit:cover;display:block}
+  .hero3 figcaption{font:italic 13px "Libre Baskerville",Georgia,serif;color:var(--muted);margin-top:10px}
+  @media(max-width:900px){.hero3 .wrap{grid-template-columns:1fr;gap:28px}.hero3 figure{height:300px}.search button{padding:0 14px}}
+
   /* annotations */
   .note{display:none;position:absolute;z-index:5;max-width:300px;background:var(--note);color:#fff;font:13px/1.4 -apple-system,sans-serif;border-radius:10px;padding:9px 12px;box-shadow:0 6px 18px rgba(0,0,0,.18);text-align:left}
   .note b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#fff;color:var(--note);font-size:12px;margin-right:6px}
@@ -155,6 +200,7 @@
   <button id="toggle" type="button">Show what changed</button>
 </div></div>
 
+<div class="shipbar"><div class="wrap"><span>We ship from Kolkata to India, the US, UK, Canada, Australia and the UAE. Duty is paid before the parcel leaves.</span><a href="#" data-mock>United States · USD</a></div></div>
 <header><div class="wrap hl" style="position:relative">
   <div class="logo"><img class="mark" alt="" src="https://fairbengal.com/_next/image?url=%2Fimages%2Fbrand%2Fmark.webp&amp;w=96&amp;q=75">Lilavati’s <b>FairBengal</b></div>
   <nav>
@@ -166,42 +212,24 @@
   <div class="note" style="top:70px;right:20px"><b>1</b>The menu uses plain labels, with the Bengali names in small type underneath. The WhatsApp button opens a one-to-one chat with the desk. On the live site it opens a group invite.</div>
 </div></header>
 
-<section class="hero2" style="position:relative"><div class="wrap">
+<section class="hero3" style="position:relative"><div class="wrap">
   <div>
-    <div class="eyebrow">For Bengalis away from Bengal</div>
-    <h1 class="hl">Your person in <em>Kolkata.</em></h1>
+    <h1 class="hl">Your person<br>in Kolkata.</h1>
     <p class="lead">Tell us what you want from Bengal, whether it is a College Street book or a gift for Ma. Someone at our Kolkata desk replies within 24 hours with one price that includes delivery.</p>
-
-    <form class="ask hl" id="ask">
-      <label for="need">What do you need from Bengal?</label>
-      <textarea id="need" placeholder="For example: Feluda Samagra box set and a Dokra owl, delivered to New Jersey before Poila Boishakh"></textarea>
-      <div class="chips">
-        <span class="chip">📚 A hard-to-find book</span>
-        <span class="chip">🎁 A gift for my parents</span>
-        <span class="chip">🧵 A Baluchari saree</span>
-      </div>
-      <div class="row">
-        <button class="btn" type="submit">Get a price →</button>
-        <a href="#shop" style="font-size:14.5px">or browse the mela</a>
-      </div>
-      <div class="reassure">You pay only after you accept the price, and you can ask without an account.</div>
-      <div class="sent" id="sent">This is a mock, so the request was not sent.</div>
+    <form class="search hl" id="ask">
+      <label for="need" class="sr" style="position:absolute;left:-9999px">What do you need from Bengal?</label>
+      <input id="need" placeholder="What do you need from Bengal?">
+      <button type="submit">Get a price</button>
     </form>
-    <div class="trust"><span>Reply in 24 hours</span><span>Duty prepaid</span><span>Ships to US, UK, Canada, Australia, UAE</span></div>
-    <div class="shipto">Delivering to <b>United States</b> · prices in <b>USD</b> · <a href="#" data-mock>change</a></div>
+    <div class="try">Try: <a class="chip-link">Feluda Samagra box set</a><a class="chip-link">Baluchari saree from Bishnupur</a><a class="chip-link">Puja gift for my parents</a></div>
+    <div class="sent" id="sent">This is a mock, so the request was not sent.</div>
+    <p class="fine">You pay only after you accept the price. You can ask without an account, or <a href="#shop">browse the mela</a>.</p>
   </div>
-
-  <div class="art" aria-hidden="true">
-    <div class="big"><img alt="" src="https://fairbengal.com/_next/image?url=%2Fimages%2Ffairground%2Fkaruhat.webp&amp;w=1200&amp;q=75"></div>
-    <div class="small"><img alt="" src="https://fairbengal.com/_next/image?url=%2Fimages%2Fdistricts%2Fstory-kolkata-college.webp&amp;w=828&amp;q=75"></div>
-    <div class="badge">Answered from our desk in Kolkata</div>
-    <div class="float"><img alt="" src="https://fairbengal.com/_next/image?url=https%3A%2F%2Fbhalobhasha-uploads.s3.ap-south-1.amazonaws.com%2Fbook-covers%2F2026%2F09%2Ffd010b2b-8c3f-4619-9965-283c3d5adca8.png&amp;w=256&amp;q=75">
-      <div><small>● Just delivered</small><b>Batik bedsheet</b><span>Sundarbans → Bengaluru</span></div></div>
-  </div>
+  <figure><img alt="Painting of a village fair in Bengal" src="https://fairbengal.com/_next/image?url=%2Fimages%2Ffairground%2Fkaruhat.webp&amp;w=1200&amp;q=75"></figure>
 </div>
   <div class="note" style="top:20px;left:20px"><b>2</b>The headline makes one promise and says who it is for. The live headline mixes shopping with professional services.</div>
-  <div class="note" style="top:360px;left:46%"><b>3</b>The request box now sits on the first screen, with one main button. Tapping an example fills the box.</div>
-  <div class="note" style="bottom:16px;left:20px"><b>4</b>The site already detects the visitor’s country, so it can show prices in their currency. Delivery facts sit under the button.</div>
+  <div class="note" style="top:330px;left:46%"><b>3</b>The request box now sits on the first screen, with one main button. Tapping an example fills the box.</div>
+  <div class="note" style="top:-6px;right:20px"><b>4</b>The site already detects the visitor’s country, so the bar above the menu shows it with prices in their currency. Delivery facts sit in the same bar.</div>
 </section>
 
 <section class="band"><div class="wrap">
@@ -301,7 +329,7 @@
 
 <script>
   const need = document.getElementById('need');
-  document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => { need.value = c.textContent; need.focus(); }));
+  document.querySelectorAll('.chip, .chip-link').forEach(c => c.addEventListener('click', () => { need.value = c.textContent; need.focus(); }));
   document.getElementById('ask').addEventListener('submit', e => { e.preventDefault(); document.getElementById('sent').style.display = 'block'; });
   document.querySelectorAll('[data-mock]').forEach(a => a.addEventListener('click', e => e.preventDefault()));
   const t = document.getElementById('toggle');
